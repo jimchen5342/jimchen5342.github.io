@@ -1,0 +1,957 @@
+[
+  {
+    "id": 1,
+    "kana": "いく",
+    "roma": "i ku",
+    "kanji": "行く",
+    "accent": "0",
+    "mean": "去"
+  },
+  {
+    "id": 2,
+    "kana": "くる",
+    "roma": "ku ru",
+    "kanji": "来る",
+    "accent": "1",
+    "mean": "來"
+  },
+  {
+    "id": 3,
+    "kana": "かえる",
+    "roma": "ka e ru",
+    "kanji": "帰る",
+    "accent": "1",
+    "mean": "回家、回去"
+  },
+  {
+    "id": 4,
+    "kana": "たべる",
+    "roma": "ta be ru",
+    "kanji": "食べる",
+    "accent": "2",
+    "mean": "吃"
+  },
+  {
+    "id": 5,
+    "kana": "のむ",
+    "roma": "no mu",
+    "kanji": "飲む",
+    "accent": "1",
+    "mean": "喝"
+  },
+  {
+    "id": 6,
+    "kana": "みる",
+    "roma": "mi ru",
+    "kanji": "見る",
+    "accent": "1",
+    "mean": "看"
+  },
+  {
+    "id": 7,
+    "kana": "きく",
+    "roma": "ki ku",
+    "kanji": "聞く",
+    "accent": "0",
+    "mean": "聽、問"
+  },
+  {
+    "id": 8,
+    "kana": "よむ",
+    "roma": "yo mu",
+    "kanji": "読む",
+    "accent": "1",
+    "mean": "讀"
+  },
+  {
+    "id": 9,
+    "kana": "かく",
+    "roma": "ka ku",
+    "kanji": "書く",
+    "accent": "1",
+    "mean": "寫、畫"
+  },
+  {
+    "id": 10,
+    "kana": "かう",
+    "roma": "ka u",
+    "kanji": "買う",
+    "accent": "0",
+    "mean": "買"
+  },
+  {
+    "id": 11,
+    "kana": "うる",
+    "roma": "u ru",
+    "kanji": "売る",
+    "accent": "0",
+    "mean": "賣"
+  },
+  {
+    "id": 12,
+    "kana": "する",
+    "roma": "su ru",
+    "accent": "0",
+    "mean": "做"
+  },
+  {
+    "id": 13,
+    "kana": "べんきょうする",
+    "roma": "be n kyo u su ru",
+    "kanji": "勉強する",
+    "accent": "0",
+    "mean": "學習、讀書"
+  },
+  {
+    "id": 14,
+    "kana": "はなす",
+    "roma": "ha na su",
+    "kanji": "話す",
+    "accent": "2",
+    "mean": "說話、講"
+  },
+  {
+    "id": 15,
+    "kana": "いう",
+    "roma": "i u",
+    "kanji": "言う",
+    "accent": "0",
+    "mean": "說"
+  },
+  {
+    "id": 16,
+    "kana": "あう",
+    "roma": "a u",
+    "kanji": "会う",
+    "accent": "1",
+    "mean": "見面"
+  },
+  {
+    "id": 17,
+    "kana": "まつ",
+    "roma": "ma tsu",
+    "kanji": "待つ",
+    "accent": "1",
+    "mean": "等待"
+  },
+  {
+    "id": 18,
+    "kana": "つくる",
+    "roma": "tsu ku ru",
+    "kanji": "作る",
+    "accent": "2",
+    "mean": "製作"
+  },
+  {
+    "id": 19,
+    "kana": "およぐ",
+    "roma": "o yo gu",
+    "kanji": "泳ぐ",
+    "accent": "2",
+    "mean": "游泳"
+  },
+  {
+    "id": 20,
+    "kana": "あそぶ",
+    "roma": "a so bu",
+    "kanji": "遊ぶ",
+    "accent": "0",
+    "mean": "遊玩"
+  },
+  {
+    "id": 21,
+    "kana": "ねる",
+    "roma": "ne ru",
+    "kanji": "寝る",
+    "accent": "0",
+    "mean": "睡覺"
+  },
+  {
+    "id": 22,
+    "kana": "おきる",
+    "roma": "o ki ru",
+    "kanji": "起きる",
+    "accent": "2",
+    "mean": "起床"
+  },
+  {
+    "id": 23,
+    "kana": "きる",
+    "roma": "ki ru",
+    "kanji": "着る",
+    "accent": "0",
+    "mean": "穿（上半身）"
+  },
+  {
+    "id": 24,
+    "kana": "はく",
+    "roma": "ha ku",
+    "kanji": "履く",
+    "accent": "0",
+    "mean": "穿（下半身、鞋襪）"
+  },
+  {
+    "id": 25,
+    "kana": "かぶる",
+    "roma": "ka bu ru",
+    "kanji": "被る",
+    "accent": "2",
+    "mean": "戴（帽子）"
+  },
+  {
+    "id": 26,
+    "kana": "かける",
+    "roma": "ka ke ru",
+    "kanji": "掛ける",
+    "accent": "2",
+    "mean": "戴（眼鏡）、掛上"
+  },
+  {
+    "id": 27,
+    "kana": "あける",
+    "roma": "a ke ru",
+    "kanji": "開ける",
+    "accent": "0",
+    "mean": "打開"
+  },
+  {
+    "id": 28,
+    "kana": "しめる",
+    "roma": "shi me ru",
+    "kanji": "閉める",
+    "accent": "2",
+    "mean": "關閉"
+  },
+  {
+    "id": 29,
+    "kana": "つける",
+    "roma": "tsu ke ru",
+    "kanji": "点ける",
+    "accent": "2",
+    "mean": "開啟（電源、燈）"
+  },
+  {
+    "id": 30,
+    "kana": "けす",
+    "roma": "ke su",
+    "kanji": "消す",
+    "accent": "0",
+    "mean": "關閉（電源、燈）、擦掉"
+  },
+  {
+    "id": 31,
+    "kana": "ある",
+    "roma": "a ru",
+    "kanji": "有る",
+    "accent": "1",
+    "mean": "有（非生物）"
+  },
+  {
+    "id": 32,
+    "kana": "いる",
+    "roma": "i ru",
+    "kanji": "居る",
+    "accent": "0",
+    "mean": "有、在（生物）"
+  },
+  {
+    "id": 33,
+    "kana": "わかる",
+    "roma": "wa ka ru",
+    "kanji": "分かる",
+    "accent": "2",
+    "mean": "懂、明白"
+  },
+  {
+    "id": 34,
+    "kana": "しる",
+    "roma": "shi ru",
+    "kanji": "知る",
+    "accent": "0",
+    "mean": "知道"
+  },
+  {
+    "id": 35,
+    "kana": "すむ",
+    "roma": "su mu",
+    "kanji": "住む",
+    "accent": "1",
+    "mean": "居住"
+  },
+  {
+    "id": 36,
+    "kana": "はたらく",
+    "roma": "ha ta ra ku",
+    "kanji": "働く",
+    "accent": "0",
+    "mean": "工作"
+  },
+  {
+    "id": 37,
+    "kana": "やすむ",
+    "roma": "ya su mu",
+    "kanji": "休む",
+    "accent": "2",
+    "mean": "休息、請假"
+  },
+  {
+    "id": 38,
+    "kana": "おわる",
+    "roma": "o wa ru",
+    "kanji": "終わる",
+    "accent": "0",
+    "mean": "結束"
+  },
+  {
+    "id": 39,
+    "kana": "はじまる",
+    "roma": "ha ji ma ru",
+    "kanji": "始まる",
+    "accent": "0",
+    "mean": "開始"
+  },
+  {
+    "id": 40,
+    "kana": "のる",
+    "roma": "no ru",
+    "kanji": "乗る",
+    "accent": "0",
+    "mean": "搭乘"
+  },
+  {
+    "id": 41,
+    "kana": "おりる",
+    "roma": "o ri ru",
+    "kanji": "降りる",
+    "accent": "2",
+    "mean": "下車"
+  },
+  {
+    "id": 42,
+    "kana": "かる",
+    "roma": "ka ru",
+    "kanji": "借りる",
+    "accent": "0",
+    "mean": "借入"
+  },
+  {
+    "id": 43,
+    "kana": "かす",
+    "roma": "ka su",
+    "kanji": "貸す",
+    "accent": "0",
+    "mean": "借出"
+  },
+  {
+    "id": 44,
+    "kana": "おしえる",
+    "roma": "o shi e ru",
+    "kanji": "教える",
+    "accent": "0",
+    "mean": "教導、告訴"
+  },
+  {
+    "id": 45,
+    "kana": "ならう",
+    "roma": "na ra u",
+    "kanji": "習う",
+    "accent": "2",
+    "mean": "學習"
+  },
+  {
+    "id": 46,
+    "kana": "あげる",
+    "roma": "a ge ru",
+    "kanji": "上げる",
+    "accent": "0",
+    "mean": "給予"
+  },
+  {
+    "id": 47,
+    "kana": "もらう",
+    "roma": "mo ra u",
+    "accent": "0",
+    "mean": "得到、收到"
+  },
+  {
+    "id": 48,
+    "kana": "きりぬく",
+    "roma": "ki ri nu ku",
+    "kanji": "切る",
+    "accent": "1",
+    "mean": "剪、切"
+  },
+  {
+    "id": 49,
+    "kana": "おくる",
+    "roma": "o ku ru",
+    "kanji": "送る",
+    "accent": "0",
+    "mean": "寄送"
+  },
+  {
+    "id": 50,
+    "kana": "てつだう",
+    "roma": "te tsu da u",
+    "kanji": "手伝う",
+    "accent": "3",
+    "mean": "幫忙"
+  },
+  {
+    "id": 51,
+    "kana": "よぶ",
+    "roma": "yo bu",
+    "kanji": "呼ぶ",
+    "accent": "0",
+    "mean": "呼喚、叫"
+  },
+  {
+    "id": 52,
+    "kana": "もつ",
+    "roma": "mo tsu",
+    "kanji": "持つ",
+    "accent": "1",
+    "mean": "持有、拿"
+  },
+  {
+    "id": 53,
+    "kana": "ふる",
+    "roma": "fu ru",
+    "kanji": "降る",
+    "accent": "1",
+    "mean": "下（雨、雪）"
+  },
+  {
+    "id": 54,
+    "kana": "とる",
+    "roma": "to ru",
+    "kanji": "取る",
+    "accent": "1",
+    "mean": "拿、取"
+  },
+  {
+    "id": 55,
+    "kana": "しゃしんをとる",
+    "roma": "sha shi n o to ru",
+    "kanji": "写真を撮る",
+    "accent": "1",
+    "mean": "拍照"
+  },
+  {
+    "id": 56,
+    "kana": "そうじする",
+    "roma": "so u ji su ru",
+    "kanji": "掃除する",
+    "accent": "0",
+    "mean": "打掃"
+  },
+  {
+    "id": 57,
+    "kana": "せんたくする",
+    "roma": "se n ta ku su ru",
+    "kanji": "洗濯する",
+    "accent": "0",
+    "mean": "洗衣服"
+  },
+  {
+    "id": 58,
+    "kana": "あらう",
+    "roma": "a ra u",
+    "kanji": "洗う",
+    "accent": "0",
+    "mean": "洗"
+  },
+  {
+    "id": 59,
+    "kana": "あびる",
+    "roma": "a bi ru",
+    "kanji": "浴びる",
+    "accent": "0",
+    "mean": "淋浴、沖洗"
+  },
+  {
+    "id": 60,
+    "kana": "はいる",
+    "roma": "ha i ru",
+    "kanji": "入る",
+    "accent": "1",
+    "mean": "進入、進入（浴室）"
+  },
+  {
+    "id": 61,
+    "kana": "でる",
+    "roma": "de ru",
+    "kanji": "出る",
+    "accent": "1",
+    "mean": "出去、出來"
+  },
+  {
+    "id": 62,
+    "kana": "すう",
+    "roma": "su u",
+    "kanji": "吸う",
+    "accent": "0",
+    "mean": "吸（菸、空氣）"
+  },
+  {
+    "id": 63,
+    "kana": "うたう",
+    "roma": "u ta u",
+    "kanji": "歌う",
+    "accent": "0",
+    "mean": "唱歌"
+  },
+  {
+    "id": 64,
+    "kana": "ひく",
+    "roma": "hi ku",
+    "kanji": "引く",
+    "accent": "0",
+    "mean": "拉、彈（樂器）"
+  },
+  {
+    "id": 65,
+    "kana": "ふく",
+    "roma": "fu ku",
+    "kanji": "吹く",
+    "accent": "1",
+    "mean": "吹（風、樂器）"
+  },
+  {
+    "id": 66,
+    "kana": "さんぽする",
+    "roma": "sa n po su ru",
+    "kanji": "散歩する",
+    "accent": "0",
+    "mean": "散步"
+  },
+  {
+    "id": 67,
+    "kana": "かいものする",
+    "roma": "ka i mo no su ru",
+    "kanji": "買い物する",
+    "accent": "0",
+    "mean": "購物"
+  },
+  {
+    "id": 68,
+    "kana": "しょくじする",
+    "roma": "sho ku ji su ru",
+    "kanji": "食事する",
+    "accent": "0",
+    "mean": "用餐"
+  },
+  {
+    "id": 69,
+    "kana": "けっこんする",
+    "roma": "ke k ko n su ru",
+    "kanji": "結婚する",
+    "accent": "0",
+    "mean": "結婚"
+  },
+  {
+    "id": 70,
+    "kana": "りょこうする",
+    "roma": "ryo ko u su ru",
+    "kanji": "旅行する",
+    "accent": "0",
+    "mean": "旅行"
+  },
+  {
+    "id": 71,
+    "kana": "あるく",
+    "roma": "a ru ku",
+    "kanji": "歩く",
+    "accent": "2",
+    "mean": "步行"
+  },
+  {
+    "id": 72,
+    "kana": "はしる",
+    "roma": "ha shi ru",
+    "kanji": "走る",
+    "accent": "2",
+    "mean": "奔跑"
+  },
+  {
+    "id": 73,
+    "kana": "とまる",
+    "roma": "to ma ru",
+    "kanji": "止まる",
+    "accent": "0",
+    "mean": "停止、停下"
+  },
+  {
+    "id": 74,
+    "kana": "まがる",
+    "roma": "ma ga ru",
+    "kanji": "曲がる",
+    "accent": "0",
+    "mean": "轉彎"
+  },
+  {
+    "id": 75,
+    "kana": "わたる",
+    "roma": "wa ta ru",
+    "kanji": "渡る",
+    "accent": "0",
+    "mean": "穿越、過（馬路/橋）"
+  },
+  {
+    "id": 76,
+    "kana": "たつ",
+    "roma": "ta tsu",
+    "kanji": "立つ",
+    "accent": "1",
+    "mean": "站立"
+  },
+  {
+    "id": 77,
+    "kana": "すわる",
+    "roma": "su wa ru",
+    "kanji": "座る",
+    "accent": "0",
+    "mean": "坐下"
+  },
+  {
+    "id": 78,
+    "kana": "おく",
+    "roma": "o ku",
+    "kanji": "置く",
+    "accent": "0",
+    "mean": "放置"
+  },
+  {
+    "id": 79,
+    "kana": "つかう",
+    "roma": "tsu ka u",
+    "kanji": "使う",
+    "accent": "0",
+    "mean": "使用"
+  },
+  {
+    "id": 80,
+    "kana": "はらう",
+    "roma": "ha ra u",
+    "kanji": "払う",
+    "accent": "2",
+    "mean": "支付、付款"
+  },
+  {
+    "id": 81,
+    "kana": "ぬぐ",
+    "roma": "nu gu",
+    "kanji": "脱ぐ",
+    "accent": "1",
+    "mean": "脫下（衣物鞋靴）"
+  },
+  {
+    "id": 82,
+    "kana": "もっていく",
+    "roma": "mo t te i ku",
+    "kanji": "持って行く",
+    "accent": "1",
+    "mean": "帶去"
+  },
+  {
+    "id": 83,
+    "kana": "もってくる",
+    "roma": "mo t te ku ru",
+    "kanji": "持って来る",
+    "accent": "1",
+    "mean": "帶來"
+  },
+  {
+    "id": 84,
+    "kana": "かえす",
+    "roma": "ka e su",
+    "kanji": "返す",
+    "accent": "1",
+    "mean": "歸還"
+  },
+  {
+    "id": 85,
+    "kana": "みせる",
+    "roma": "mi se ru",
+    "kanji": "見せる",
+    "accent": "2",
+    "mean": "出示、給看"
+  },
+  {
+    "id": 86,
+    "kana": "わすれる",
+    "roma": "wa su re ru",
+    "kanji": "忘れる",
+    "accent": "0",
+    "mean": "忘記"
+  },
+  {
+    "id": 87,
+    "kana": "なくす",
+    "roma": "na ku su",
+    "kanji": "無くす",
+    "accent": "0",
+    "mean": "遺失、丟失"
+  },
+  {
+    "id": 88,
+    "kana": "こまる",
+    "roma": "ko ma ru",
+    "kanji": "困る",
+    "accent": "2",
+    "mean": "困擾、相當為難"
+  },
+  {
+    "id": 89,
+    "kana": "つかれる",
+    "roma": "tsu ka re ru",
+    "kanji": "疲れる",
+    "accent": "3",
+    "mean": "疲勞、累"
+  },
+  {
+    "id": 90,
+    "kana": "おなかがあく",
+    "roma": "o na ka ga a ku",
+    "accent": "0",
+    "mean": "肚子餓"
+  },
+  {
+    "id": 91,
+    "kana": "のどがかわく",
+    "roma": "no do ga ka wa ku",
+    "accent": "0",
+    "mean": "口渴"
+  },
+  {
+    "id": 92,
+    "kana": "あめがふる",
+    "roma": "a me ga fu ru",
+    "kanji": "雨が降る",
+    "accent": "1",
+    "mean": "下雨"
+  },
+  {
+    "id": 93,
+    "kana": "くもる",
+    "roma": "ku mo ru",
+    "kanji": "曇る",
+    "accent": "2",
+    "mean": "陰天"
+  },
+  {
+    "id": 94,
+    "kana": "はれる",
+    "roma": "ha re ru",
+    "kanji": "晴れる",
+    "accent": "2",
+    "mean": "放晴"
+  },
+  {
+    "id": 95,
+    "kana": "さわる",
+    "roma": "sa wa ru",
+    "kanji": "触る",
+    "accent": "0",
+    "mean": "觸摸"
+  },
+  {
+    "id": 96,
+    "kana": "ならぶ",
+    "roma": "na ra bu",
+    "kanji": "並ぶ",
+    "accent": "0",
+    "mean": "排隊、並列"
+  },
+  {
+    "id": 97,
+    "kana": "ならべる",
+    "roma": "na ra be ru",
+    "kanji": "並べる",
+    "accent": "0",
+    "mean": "排列、擺放"
+  },
+  {
+    "id": 98,
+    "kana": "はる",
+    "roma": "ha ru",
+    "kanji": "貼る",
+    "accent": "0",
+    "mean": "張貼"
+  },
+  {
+    "id": 99,
+    "kana": "まつのをまつ",
+    "roma": "ma tsu",
+    "kanji": "待つ",
+    "accent": "1",
+    "mean": "等待"
+  },
+  {
+    "id": 100,
+    "kana": "でんわをかける",
+    "roma": "de n wa o ka ke ru",
+    "kanji": "電話をかける",
+    "accent": "2",
+    "mean": "打電話"
+  },
+  {
+    "id": 101,
+    "kana": "であう",
+    "roma": "de a u",
+    "kanji": "出会う",
+    "accent": "2",
+    "mean": "遇見"
+  },
+  {
+    "id": 102,
+    "kana": "たんじょうびをむかえる",
+    "roma": "ta n jo u bi o mu ka e ru",
+    "accent": "0",
+    "mean": "迎接生日"
+  },
+  {
+    "id": 103,
+    "kana": "むかえる",
+    "roma": "mu ka e ru",
+    "kanji": "迎える",
+    "accent": "0",
+    "mean": "迎接"
+  },
+  {
+    "id": 104,
+    "kana": "のりかえる",
+    "roma": "no ri ka e ru",
+    "kanji": "乗り換える",
+    "accent": "3",
+    "mean": "轉乘、換車"
+  },
+  {
+    "id": 105,
+    "kana": "かんがえる",
+    "roma": "ka n ga e ru",
+    "kanji": "考える",
+    "accent": "3",
+    "mean": "思考、考慮"
+  },
+  {
+    "id": 106,
+    "kana": "つく",
+    "roma": "tsu ku",
+    "kanji": "着く",
+    "accent": "1",
+    "mean": "到達"
+  },
+  {
+    "id": 107,
+    "kana": "としをとる",
+    "roma": "to shi o to ru",
+    "kanji": "年を取る",
+    "accent": "2",
+    "mean": "上年紀、長歲數"
+  },
+  {
+    "id": 108,
+    "kana": "たんぱく質をとる",
+    "roma": "to ru",
+    "kanji": "取る",
+    "accent": "1",
+    "mean": "攝取"
+  },
+  {
+    "id": 109,
+    "kana": "おす",
+    "roma": "o su",
+    "kanji": "押す",
+    "accent": "0",
+    "mean": "按、壓、推"
+  },
+  {
+    "id": 110,
+    "kana": "ひっぱる",
+    "roma": "hi p pa ru",
+    "kanji": "引っ張る",
+    "accent": "3",
+    "mean": "拉、牽引"
+  },
+  {
+    "id": 111,
+    "kana": "さく",
+    "roma": "sa ku",
+    "kanji": "咲く",
+    "accent": "0",
+    "mean": "開花"
+  },
+  {
+    "id": 112,
+    "kana": "なく",
+    "roma": "na ku",
+    "kanji": "鳴く",
+    "accent": "0",
+    "mean": "叫（動物）"
+  },
+  {
+    "id": 113,
+    "kana": "なく",
+    "roma": "na ku",
+    "kanji": "泣く",
+    "accent": "0",
+    "mean": "哭泣"
+  },
+  {
+    "id": 114,
+    "kana": "わらう",
+    "roma": "wa ra u",
+    "kanji": "笑う",
+    "accent": "0",
+    "mean": "微笑、笑"
+  },
+  {
+    "id": 115,
+    "kana": "おこる",
+    "roma": "o ko ru",
+    "kanji": "怒る",
+    "accent": "2",
+    "mean": "生氣"
+  },
+  {
+    "id": 116,
+    "kana": "しかる",
+    "roma": "shi ka ru",
+    "kanji": "叱る",
+    "accent": "0",
+    "mean": "責備"
+  },
+  {
+    "id": 117,
+    "kana": "ほめる",
+    "roma": "ho me ru",
+    "kanji": "褒める",
+    "accent": "2",
+    "mean": "稱讚"
+  },
+  {
+    "id": 118,
+    "kana": "さそう",
+    "roma": "sa so u",
+    "kanji": "誘う",
+    "accent": "0",
+    "mean": "邀請"
+  },
+  {
+    "id": 119,
+    "kana": "たのむ",
+    "roma": "ta no mu",
+    "kanji": "頼む",
+    "accent": "2",
+    "mean": "請求、拜託"
+  },
+  {
+    "id": 120,
+    "kana": "ことわる",
+    "roma": "ko to wa ru",
+    "kanji": "断る",
+    "accent": "3",
+    "mean": "拒絕"
+  }
+]

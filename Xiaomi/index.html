@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title></title>
+
+  <style>
+    * {
+      -webkit-box-sizing: border-box;
+      -moz-box-sizing: border-box;
+      box-sizing: border-box;
+      /* user-select: none; */
+      font-family: 'Times New Roman', 'Helvetica Neue', 微軟正黑體, 'Microsoft Jhenghei', Helvetica, Arial, sans-serif;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      /* background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%); */
+      min-height: 100vh;
+      font-family: 'Outfit', 'Noto Sans TC', sans-serif;
+      color: #333;
+      font-size: 16px;
+    }
+  </style>
+</head>
+
+<body style="display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 100vh;">
+  <div
+    style="flex:1; display: flex; flex-direction: row; align-items: flex-start; width: 100%; margin-bottom: 20px; border: 1px solid #ccc; overflow: auto; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); ">
+    <canvas id="canvas" style="display: block; flex-shrink: 0;"></canvas>
+  </div>
+
+</body>
+<script>
+  const SCALE = 0.3; // 縮小
+  const canvas = document.getElementById('canvas');
+  const ctx = canvas.getContext('2d');
+  const loadedImages = [];
+
+  function readFileAsImage(file) {
+    return new Promise((resolve, reject) => {
+      const reader = new FileReader();
+      reader.onload = function (event) {
+        const img = new Image();
+        img.onload = () => resolve(img);
+        img.onerror = () => reject(new Error(`無法載入圖檔：${file.name}`));
+        img.src = event.target.result;
+      };
+      reader.onerror = () => reject(new Error(`無法讀取檔案：${file.name}`));
+      reader.readAsDataURL(file);
+    });
+  }
+
+  function renderImages() {
+    if (loadedImages.length === 0) return;
+
+    const scaledSizes = loadedImages.map((img) => ({
+      img,
+      width: Math.max(1, Math.round(img.naturalWidth * SCALE)),
+      height: Math.max(1, Math.round(img.naturalHeight * SCALE)),
+    }));
+
+    const totalWidth = scaledSizes.reduce((sum, item) => sum + item.width, 0);
+    const maxHeight = Math.max(...scaledSizes.map((item) => item.height));
+
+    // 重設 canvas 尺寸會清除畫布內容，因此需依序重繪所有已載入圖檔
+    canvas.width = totalWidth;
+    canvas.height = maxHeight;
+    ctx.imageSmoothingEnabled = true;
+    ctx.imageSmoothingQuality = 'high';
+
+    let offsetX = 0;
+    for (const { img, width, height } of scaledSizes) {
+      ctx.drawImage(img, offsetX, 0, width, height);
+      offsetX += width;
+    }
+  }
+
+  window.onload = async function () {
+
+  }
+  window.ondragover = function (e) {
+    e.preventDefault();
+  }
+  window.ondrop = async function (e) { // 可得到 base64
+    e.preventDefault();
+    const files = [];
+
+    if (e.dataTransfer.items) {
+      for (let i = 0; i < e.dataTransfer.items.length; i++) {
+        if (e.dataTransfer.items[i].kind === 'file') {
+          const file = e.dataTransfer.items[i].getAsFile();
+          if (file && file.type.startsWith('image/')) {
+            files.push(file);
+          }
+        }
+      }
+    } else if (e.dataTransfer.files) {
+      for (let i = 0; i < e.dataTransfer.files.length; i++) {
+        const file = e.dataTransfer.files[i];
+        if (file && file.type.startsWith('image/')) {
+          files.push(file);
+        }
+      }
+    }
+
+    if (files.length === 0) return;
+
+    const results = await Promise.allSettled(files.map(readFileAsImage));
+    for (const result of results) {
+      if (result.status === 'fulfilled') {
+        loadedImages.push(result.value);
+      } else {
+        console.error(result.reason);
+      }
+    }
+
+    renderImages();
+  }
+
+
+</script>
+
+</html>

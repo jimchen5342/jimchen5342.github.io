@@ -1,0 +1,1514 @@
+[
+  {
+    "id": 1,
+    "kana": "おいしい",
+    "roma": "o i shi i",
+    "kanji": "美味しい",
+    "accent": "0",
+    "mean": "好吃"
+  },
+  {
+    "id": 2,
+    "kana": "すみません",
+    "roma": "su mi ma se n",
+    "accent": "4",
+    "mean": "不好意思 / 對不起"
+  },
+  {
+    "id": 3,
+    "kana": "やったね",
+    "roma": "ya tta ne",
+    "accent": "3",
+    "mean": "太好了 / 搞定了"
+  },
+  {
+    "id": 4,
+    "kana": "けっこうです",
+    "roma": "ke kko u de su",
+    "kanji": "結構です",
+    "accent": "1",
+    "mean": "不用了 / 足夠了"
+  },
+  {
+    "id": 5,
+    "kana": "こっち",
+    "roma": "ko cchi",
+    "accent": "3",
+    "mean": "這邊"
+  },
+  {
+    "id": 6,
+    "kana": "さいこう",
+    "roma": "sa i kō",
+    "kanji": "最高",
+    "accent": "0",
+    "mean": "太棒了 / 最棒"
+  },
+  {
+    "id": 7,
+    "kana": "いってきます",
+    "roma": "i tte ki ma su",
+    "kanji": "行ってきます",
+    "accent": "4",
+    "mean": "我出門了"
+  },
+  {
+    "id": 8,
+    "kana": "もちろん",
+    "roma": "mo chi ro n",
+    "accent": "2",
+    "mean": "當然"
+  },
+  {
+    "id": 9,
+    "kana": "なんで",
+    "roma": "na n de",
+    "accent": "1",
+    "mean": "為什麼"
+  },
+  {
+    "id": 10,
+    "kana": "びみょう",
+    "roma": "bi myō",
+    "kanji": "微妙",
+    "accent": "0",
+    "mean": "一言難盡 / 難以形容"
+  },
+  {
+    "id": 11,
+    "kana": "おはよう",
+    "roma": "o ha yō",
+    "accent": "0",
+    "mean": "早安"
+  },
+  {
+    "id": 12,
+    "kana": "ありがとう",
+    "roma": "a ri ga tō",
+    "accent": "2",
+    "mean": "謝謝"
+  },
+  {
+    "id": 13,
+    "kana": "いこう",
+    "roma": "i kō",
+    "kanji": "行こう",
+    "accent": "1",
+    "mean": "走吧"
+  },
+  {
+    "id": 14,
+    "kana": "ほんとうに",
+    "roma": "ho n tō ni",
+    "kanji": "言分当に",
+    "accent": "0",
+    "mean": "真的嗎 / 確實"
+  },
+  {
+    "id": 15,
+    "kana": "がんばって",
+    "roma": "ga n ba tte",
+    "kanji": "頑張って",
+    "accent": "1",
+    "mean": "加油"
+  },
+  {
+    "id": 16,
+    "kana": "まって",
+    "roma": "ma tte",
+    "kanji": "待って",
+    "accent": "1",
+    "mean": "等一下"
+  },
+  {
+    "id": 17,
+    "kana": "いただきます",
+    "roma": "i ta da ki ma su",
+    "accent": "4",
+    "mean": "我開動了"
+  },
+  {
+    "id": 18,
+    "kana": "わかった",
+    "roma": "wa ka tta",
+    "accent": "2",
+    "mean": "知道了 / 了解"
+  },
+  {
+    "id": 19,
+    "kana": "むり",
+    "roma": "mu ri",
+    "kanji": "無理",
+    "accent": "1",
+    "mean": "不可能 / 做不到"
+  },
+  {
+    "id": 20,
+    "kana": "ただいま",
+    "roma": "ta da i ma",
+    "accent": "4",
+    "mean": "我回來了"
+  },
+  {
+    "id": 21,
+    "kana": "ごめんね",
+    "roma": "go me n ne",
+    "accent": "0",
+    "mean": "對不起"
+  },
+  {
+    "id": 22,
+    "kana": "いいね",
+    "roma": "i i ne",
+    "accent": "1",
+    "mean": "讚喔 / 不錯"
+  },
+  {
+    "id": 23,
+    "kana": "うそでしょ",
+    "roma": "u so de sho",
+    "kanji": "嘘でしょ",
+    "accent": "1",
+    "mean": "真的假的 / 騙人的吧"
+  },
+  {
+    "id": 24,
+    "kana": "もうすぐ",
+    "roma": "mō su gu",
+    "accent": "0",
+    "mean": "馬上 / 快要"
+  },
+  {
+    "id": 25,
+    "kana": "つかれた",
+    "roma": "tsu ka re ta",
+    "kanji": "疲れた",
+    "accent": "3",
+    "mean": "好累"
+  },
+  {
+    "id": 26,
+    "kana": "おかえり",
+    "roma": "o ka e ri",
+    "kanji": "お帰り",
+    "accent": "0",
+    "mean": "歡迎回來"
+  },
+  {
+    "id": 27,
+    "kana": "そうだね",
+    "roma": "sō da ne",
+    "accent": "1",
+    "mean": "也是呢 / 沒錯"
+  },
+  {
+    "id": 28,
+    "kana": "どうした",
+    "roma": "dō shi ta",
+    "accent": "1",
+    "mean": "怎麼了"
+  },
+  {
+    "id": 29,
+    "kana": "きいて",
+    "roma": "ki i te",
+    "kanji": "聞いて",
+    "accent": "1",
+    "mean": "聽我說"
+  },
+  {
+    "id": 30,
+    "kana": "ぶっちゃけ",
+    "roma": "bu ccha ke",
+    "accent": "0",
+    "mean": "坦白說"
+  },
+  {
+    "id": 31,
+    "kana": "やばい",
+    "roma": "ya ba i",
+    "accent": "2",
+    "mean": "太糟了 / 不得了"
+  },
+  {
+    "id": 32,
+    "kana": "マジ",
+    "roma": "ma ji",
+    "accent": "1",
+    "mean": "認真的嗎"
+  },
+  {
+    "id": 33,
+    "kana": "かんぱい",
+    "roma": "ka n pa i",
+    "kanji": "乾杯",
+    "accent": "0",
+    "mean": "乾杯"
+  },
+  {
+    "id": 34,
+    "kana": "ていうか",
+    "roma": "te i u ka",
+    "accent": "0",
+    "mean": "話說回來"
+  },
+  {
+    "id": 35,
+    "kana": "なるほど",
+    "roma": "na ru ho do",
+    "accent": "0",
+    "mean": "原來如此"
+  },
+  {
+    "id": 36,
+    "kana": "そのちょうし",
+    "roma": "so no chō shi",
+    "kanji": "その調子",
+    "accent": "0",
+    "mean": "保持這個狀態"
+  },
+  {
+    "id": 37,
+    "kana": "たのしもう",
+    "roma": "ta no shi mō",
+    "kanji": "楽しもう",
+    "accent": "4",
+    "mean": "好好享受吧"
+  },
+  {
+    "id": 38,
+    "kana": "ねむい",
+    "roma": "ne mu i",
+    "kanji": "眠い",
+    "accent": "2",
+    "mean": "想睡覺"
+  },
+  {
+    "id": 39,
+    "kana": "きにしないで",
+    "roma": "ki ni shi na i de",
+    "kanji": "気にしないで",
+    "accent": "1",
+    "mean": "別介意"
+  },
+  {
+    "id": 40,
+    "kana": "できるよ",
+    "roma": "de ki ru yo",
+    "accent": "2",
+    "mean": "做得到的"
+  },
+  {
+    "id": 41,
+    "kana": "みて",
+    "roma": "mi te",
+    "kanji": "見て",
+    "accent": "1",
+    "mean": "你看"
+  },
+  {
+    "id": 42,
+    "kana": "ごちそうさま",
+    "roma": "go chi sō sa ma",
+    "kanji": "ご馳走様",
+    "accent": "4",
+    "mean": "我吃飽了"
+  },
+  {
+    "id": 43,
+    "kana": "いらない",
+    "roma": "i ra na i",
+    "accent": "2",
+    "mean": "不需要"
+  },
+  {
+    "id": 44,
+    "kana": "びっくりした",
+    "roma": "bi kku ri shi ta",
+    "accent": "3",
+    "mean": "嚇了一跳"
+  },
+  {
+    "id": 45,
+    "kana": "こんにちは",
+    "roma": "ko n ni chi wa",
+    "accent": "0",
+    "mean": "你好"
+  },
+  {
+    "id": 46,
+    "kana": "たしかに",
+    "roma": "ta shi ka ni",
+    "kanji": "確かに",
+    "accent": "1",
+    "mean": "確實"
+  },
+  {
+    "id": 47,
+    "kana": "だいじょうぶ",
+    "roma": "da i jō bu",
+    "kanji": "大丈夫",
+    "accent": "3",
+    "mean": "沒關係 / 沒問題"
+  },
+  {
+    "id": 48,
+    "kana": "ついた",
+    "roma": "tsu i ta",
+    "kanji": "着いた",
+    "accent": "1",
+    "mean": "到了"
+  },
+  {
+    "id": 49,
+    "kana": "さいあく",
+    "roma": "sa i a ku",
+    "kanji": "最悪",
+    "accent": "0",
+    "mean": "太糟了"
+  },
+  {
+    "id": 50,
+    "kana": "いますぐ",
+    "roma": "i ma su gu",
+    "kanji": "今すぐ",
+    "accent": "1",
+    "mean": "現在立刻"
+  },
+  {
+    "id": 51,
+    "kana": "たのしい",
+    "roma": "ta no shi i",
+    "kanji": "楽しい",
+    "accent": "3",
+    "mean": "開心 / 開心"
+  },
+  {
+    "id": 52,
+    "kana": "さすが",
+    "roma": "sa su ga",
+    "accent": "0",
+    "mean": "不愧是"
+  },
+  {
+    "id": 53,
+    "kana": "いそいで",
+    "roma": "i so i de",
+    "kanji": "急いで",
+    "accent": "1",
+    "mean": "快一點"
+  },
+  {
+    "id": 54,
+    "kana": "おなかすいた",
+    "roma": "o na ka su i ta",
+    "kanji": "お腹空いた",
+    "accent": "3",
+    "mean": "肚子餓了"
+  },
+  {
+    "id": 55,
+    "kana": "ダメ",
+    "roma": "da me",
+    "accent": "2",
+    "mean": "不行"
+  },
+  {
+    "id": 56,
+    "kana": "よろしく",
+    "roma": "yo ro shi ku",
+    "accent": "0",
+    "mean": "請多指教"
+  },
+  {
+    "id": 57,
+    "kana": "そのとおり",
+    "roma": "so no tō ri",
+    "kanji": "その通り",
+    "accent": "3",
+    "mean": "正如你所言 / 沒錯"
+  },
+  {
+    "id": 58,
+    "kana": "どういうこと",
+    "roma": "dō i u ko to",
+    "accent": "1",
+    "mean": "什麼意思"
+  },
+  {
+    "id": 59,
+    "kana": "すごい",
+    "roma": "su go i",
+    "accent": "2",
+    "mean": "厲害"
+  },
+  {
+    "id": 60,
+    "kana": "かえろう",
+    "roma": "ka e rō",
+    "kanji": "帰ろう",
+    "accent": "3",
+    "mean": "回去吧"
+  },
+  {
+    "id": 61,
+    "kana": "まあまあ",
+    "roma": "mā mā",
+    "accent": "1",
+    "mean": "還算可以 / 還行"
+  },
+  {
+    "id": 62,
+    "kana": "またあしたね",
+    "roma": "ma ta a shi ta ne",
+    "kanji": "また明日ね",
+    "accent": "0",
+    "mean": "明天見"
+  },
+  {
+    "id": 63,
+    "kana": "あつい",
+    "roma": "a tsu i",
+    "kanji": "暑い",
+    "accent": "2",
+    "mean": "好熱"
+  },
+  {
+    "id": 64,
+    "kana": "どういたしまして",
+    "roma": "dō i ta shi ma shi te",
+    "accent": "1",
+    "mean": "不客氣"
+  },
+  {
+    "id": 65,
+    "kana": "すごいね",
+    "roma": "su go i ne",
+    "accent": "2",
+    "mean": "好厲害喔"
+  },
+  {
+    "id": 66,
+    "kana": "ためしてみて",
+    "roma": "ta me shi te mi te",
+    "kanji": "試してみて",
+    "accent": "1",
+    "mean": "試試看吧"
+  },
+  {
+    "id": 67,
+    "kana": "うまい",
+    "roma": "u ma i",
+    "accent": "2",
+    "mean": "好吃的 / 厲害的"
+  },
+  {
+    "id": 68,
+    "kana": "いやだ",
+    "roma": "i ya da",
+    "kanji": "嫌だ",
+    "accent": "2",
+    "mean": "不要 / 討厭"
+  },
+  {
+    "id": 69,
+    "kana": "こんばんは",
+    "roma": "ko n ba n wa",
+    "accent": "0",
+    "mean": "晚上好"
+  },
+  {
+    "id": 70,
+    "kana": "りょうかい",
+    "roma": "ryō ka i",
+    "kanji": "了解",
+    "accent": "0",
+    "mean": "了解 / 收到"
+  },
+  {
+    "id": 71,
+    "kana": "なにそれ",
+    "roma": "na ni so re",
+    "kanji": "何それ",
+    "accent": "1",
+    "mean": "那是什麼"
+  },
+  {
+    "id": 72,
+    "kana": "きて",
+    "roma": "ki te",
+    "kanji": "来て",
+    "accent": "1",
+    "mean": "過來"
+  },
+  {
+    "id": 73,
+    "kana": "またこんど",
+    "roma": "ma ta ko n do",
+    "kanji": "また今度",
+    "accent": "0",
+    "mean": "下次吧"
+  },
+  {
+    "id": 74,
+    "kana": "さむい",
+    "roma": "sa mu i",
+    "kanji": "寒い",
+    "accent": "2",
+    "mean": "好冷"
+  },
+  {
+    "id": 75,
+    "kana": "たいへんだね",
+    "roma": "ta i he n da ne",
+    "kanji": "大変だね",
+    "accent": "0",
+    "mean": "真辛苦呢"
+  },
+  {
+    "id": 76,
+    "kana": "いけるよ",
+    "roma": "i ke ru yo",
+    "kanji": "行けるよ",
+    "accent": "2",
+    "mean": "沒問題的 / 行得通"
+  },
+  {
+    "id": 77,
+    "kana": "すわって",
+    "roma": "su wa tte",
+    "kanji": "座って",
+    "accent": "0",
+    "mean": "請坐"
+  },
+  {
+    "id": 78,
+    "kana": "おなかいっぱい",
+    "roma": "o na ka i ppa i",
+    "kanji": "お腹いっぱい",
+    "accent": "0",
+    "mean": "吃飽了"
+  },
+  {
+    "id": 79,
+    "kana": "やだ",
+    "roma": "ya da",
+    "accent": "1",
+    "mean": "不要啦"
+  },
+  {
+    "id": 80,
+    "kana": "いいの",
+    "roma": "i i no",
+    "accent": "1",
+    "mean": "可以嗎 / 這樣好嗎"
+  },
+  {
+    "id": 81,
+    "kana": "うそ",
+    "roma": "u so",
+    "kanji": "嘘",
+    "accent": "1",
+    "mean": "騙人 / 真的假的"
+  },
+  {
+    "id": 82,
+    "kana": "そこ",
+    "roma": "so ko",
+    "accent": "0",
+    "mean": "那邊"
+  },
+  {
+    "id": 83,
+    "kana": "ふつう",
+    "roma": "fu tsū",
+    "kanji": "普通",
+    "accent": "0",
+    "mean": "普通 / 一般"
+  },
+  {
+    "id": 84,
+    "kana": "ちょっとまって",
+    "roma": "cho tto ma tte",
+    "kanji": "ちょっと待って",
+    "accent": "1",
+    "mean": "稍等一下"
+  },
+  {
+    "id": 85,
+    "kana": "いたい",
+    "roma": "i ta i",
+    "kanji": "痛い",
+    "accent": "2",
+    "mean": "好痛"
+  },
+  {
+    "id": 86,
+    "kana": "わるかった",
+    "roma": "wa ru ka tta",
+    "kanji": "悪かった",
+    "accent": "3",
+    "mean": "是我不好 / 抱歉"
+  },
+  {
+    "id": 87,
+    "kana": "まかせて",
+    "roma": "ma ka se te",
+    "kanji": "任せて",
+    "accent": "1",
+    "mean": "交給我吧"
+  },
+  {
+    "id": 88,
+    "kana": "たって",
+    "roma": "ta tte",
+    "kanji": "立って",
+    "accent": "1",
+    "mean": "站起來"
+  },
+  {
+    "id": 89,
+    "kana": "まずい",
+    "roma": "ma zu i",
+    "accent": "2",
+    "mean": "難吃 / 糟糕"
+  },
+  {
+    "id": 90,
+    "kana": "いってらっしゃい",
+    "roma": "i tte ra sshai",
+    "accent": "4",
+    "mean": "慢走 / 路上小心"
+  },
+  {
+    "id": 91,
+    "kana": "そうそう",
+    "roma": "sō sō",
+    "accent": "1",
+    "mean": "對對對"
+  },
+  {
+    "id": 92,
+    "kana": "マジで",
+    "roma": "ma ji de",
+    "accent": "1",
+    "mean": "認真的嗎 / 真的嗎"
+  },
+  {
+    "id": 93,
+    "kana": "あっち",
+    "roma": "a cchi",
+    "accent": "3",
+    "mean": "那邊"
+  },
+  {
+    "id": 94,
+    "kana": "ひどい",
+    "roma": "hi do i",
+    "accent": "2",
+    "mean": "過分"
+  },
+  {
+    "id": 95,
+    "kana": "うれしい",
+    "roma": "u re shi i",
+    "kanji": "嬉しい",
+    "accent": "3",
+    "mean": "開心 / 高興"
+  },
+  {
+    "id": 96,
+    "kana": "かわいそう",
+    "roma": "ka wa i sō",
+    "accent": "3",
+    "mean": "好可憐"
+  },
+  {
+    "id": 97,
+    "kana": "やってみて",
+    "roma": "ya tte mi te",
+    "accent": "1",
+    "mean": "做做看吧"
+  },
+  {
+    "id": 98,
+    "kana": "おかわり",
+    "roma": "o ka wa ri",
+    "kanji": "お変わり",
+    "accent": "3",
+    "mean": "再來一碗 / 續杯"
+  },
+  {
+    "id": 99,
+    "kana": "しんじられない",
+    "roma": "shi n ji ra re na i",
+    "kanji": "信じられない",
+    "accent": "6",
+    "mean": "難以置信"
+  },
+  {
+    "id": 100,
+    "kana": "またね",
+    "roma": "ma ta ne",
+    "accent": "0",
+    "mean": "再見"
+  },
+  {
+    "id": 101,
+    "kana": "どうして",
+    "roma": "dō shi te",
+    "accent": "1",
+    "mean": "為什麼"
+  },
+  {
+    "id": 102,
+    "kana": "ここ",
+    "roma": "ko ko",
+    "accent": "0",
+    "mean": "這裡"
+  },
+  {
+    "id": 103,
+    "kana": "ダメだね",
+    "roma": "da me da ne",
+    "accent": "2",
+    "mean": "不行呢"
+  },
+  {
+    "id": 104,
+    "kana": "きのう",
+    "roma": "ki nō",
+    "kanji": "昨日",
+    "accent": "2",
+    "mean": "昨天"
+  },
+  {
+    "id": 105,
+    "kana": "かなしい",
+    "roma": "ka na shi i",
+    "kanji": "悲しい",
+    "accent": "3",
+    "mean": "難過 / 悲傷"
+  },
+  {
+    "id": 106,
+    "kana": "ごめんなさい",
+    "roma": "go me n na sa i",
+    "accent": "5",
+    "mean": "對不起"
+  },
+  {
+    "id": 107,
+    "kana": "よかったね",
+    "roma": "yo ka tta ne",
+    "accent": "1",
+    "mean": "太好了呢"
+  },
+  {
+    "id": 108,
+    "kana": "ゆっくり",
+    "roma": "yu kku ri",
+    "accent": "3",
+    "mean": "慢慢來"
+  },
+  {
+    "id": 109,
+    "kana": "ない",
+    "roma": "na i",
+    "accent": "1",
+    "mean": "沒有 / 不可能"
+  },
+  {
+    "id": 110,
+    "kana": "とうぜん",
+    "roma": "tō ze n",
+    "kanji": "当然",
+    "accent": "0",
+    "mean": "當然"
+  },
+  {
+    "id": 111,
+    "kana": "だれか",
+    "roma": "da re ka",
+    "kanji": "誰か",
+    "accent": "1",
+    "mean": "有人嗎 / 誰"
+  },
+  {
+    "id": 112,
+    "kana": "どこ",
+    "roma": "do ko",
+    "accent": "1",
+    "mean": "在哪裡"
+  },
+  {
+    "id": 113,
+    "kana": "すき",
+    "roma": "su ki",
+    "kanji": "好き",
+    "accent": "2",
+    "mean": "喜歡"
+  },
+  {
+    "id": 114,
+    "kana": "あした",
+    "roma": "a shi ta",
+    "kanji": "明日",
+    "accent": "3",
+    "mean": "明天"
+  },
+  {
+    "id": 115,
+    "kana": "さびしい",
+    "roma": "sa bi shi i",
+    "kanji": "寂しい",
+    "accent": "3",
+    "mean": "寂寞"
+  },
+  {
+    "id": 116,
+    "kana": "わかるよ",
+    "roma": "wa ka ru yo",
+    "accent": "2",
+    "mean": "我懂"
+  },
+  {
+    "id": 117,
+    "kana": "おしえて",
+    "roma": "o shi e te",
+    "kanji": "教えて",
+    "accent": "0",
+    "mean": "告訴我"
+  },
+  {
+    "id": 118,
+    "kana": "もういっぱい",
+    "roma": "mō i ppa i",
+    "kanji": "もう1杯",
+    "accent": "1",
+    "mean": "再來一杯"
+  },
+  {
+    "id": 119,
+    "kana": "なんとなんと",
+    "roma": "na n to na n to",
+    "accent": "1",
+    "mean": "沒想到 / 居然"
+  },
+  {
+    "id": 120,
+    "kana": "じゃあね",
+    "roma": "jā ne",
+    "accent": "1",
+    "mean": "拜拜 / 再見"
+  },
+  {
+    "id": 121,
+    "kana": "なに",
+    "roma": "na ni",
+    "kanji": "何",
+    "accent": "1",
+    "mean": "什麼"
+  },
+  {
+    "id": 122,
+    "kana": "あそこ",
+    "roma": "a so ko",
+    "accent": "0",
+    "mean": "那裡"
+  },
+  {
+    "id": 123,
+    "kana": "きらい",
+    "roma": "ki ra i",
+    "kanji": "嫌い",
+    "accent": "0",
+    "mean": "討厭"
+  },
+  {
+    "id": 124,
+    "kana": "いつ",
+    "roma": "i tsu",
+    "accent": "1",
+    "mean": "什麼時候"
+  },
+  {
+    "id": 125,
+    "kana": "つらい",
+    "roma": "tsu ra i",
+    "kanji": "辛い",
+    "accent": "2",
+    "mean": "痛苦 / 難受"
+  },
+  {
+    "id": 126,
+    "kana": "かまわない",
+    "roma": "ka ma wa na i",
+    "kanji": "構わない",
+    "accent": "3",
+    "mean": "沒關係 / 不介意"
+  },
+  {
+    "id": 127,
+    "kana": "だいじょうぶだよ",
+    "roma": "da i jō bu da yo",
+    "kanji": "大丈夫だよ",
+    "accent": "3",
+    "mean": "沒問題的"
+  },
+  {
+    "id": 128,
+    "kana": "かして",
+    "roma": "ka shi te",
+    "kanji": "貸して",
+    "accent": "1",
+    "mean": "借我"
+  },
+  {
+    "id": 129,
+    "kana": "ちがうよ",
+    "roma": "chi ga u yo",
+    "kanji": "違うよ",
+    "accent": "0",
+    "mean": "不對喔"
+  },
+  {
+    "id": 130,
+    "kana": "まあね",
+    "roma": "mā ne",
+    "accent": "1",
+    "mean": "算吧 / 算是吧"
+  },
+  {
+    "id": 131,
+    "kana": "つらいね",
+    "roma": "tsu ra i ne",
+    "kanji": "辛いね",
+    "accent": "2",
+    "mean": "很辛苦呢"
+  },
+  {
+    "id": 132,
+    "kana": "あそぼう",
+    "roma": "a so bō",
+    "kanji": "遊ぼう",
+    "accent": "0",
+    "mean": "一起玩吧"
+  },
+  {
+    "id": 133,
+    "kana": "べつばら",
+    "roma": "be tsu ba ra",
+    "kanji": "別腹",
+    "accent": "0",
+    "mean": "另一個胃 (甜點)"
+  },
+  {
+    "id": 134,
+    "kana": "いくら",
+    "roma": "i ku ra",
+    "accent": "1",
+    "mean": "多少錢"
+  },
+  {
+    "id": 135,
+    "kana": "おさきに",
+    "roma": "o sa ki ni",
+    "kanji": "お先に",
+    "accent": "0",
+    "mean": "我先走了"
+  },
+  {
+    "id": 136,
+    "kana": "どうぞ",
+    "roma": "dō zo",
+    "accent": "1",
+    "mean": "請"
+  },
+  {
+    "id": 137,
+    "kana": "あのね",
+    "roma": "a no ne",
+    "accent": "0",
+    "mean": "那個啊 / 跟你說喔"
+  },
+  {
+    "id": 138,
+    "kana": "いこうよ",
+    "roma": "i kō yo",
+    "kanji": "行こうよ",
+    "accent": "1",
+    "mean": "一起去吧"
+  },
+  {
+    "id": 139,
+    "kana": "ざんねん",
+    "roma": "za n ne n",
+    "kanji": "残念",
+    "accent": "3",
+    "mean": "可惜"
+  },
+  {
+    "id": 140,
+    "kana": "たかい",
+    "roma": "ta ka i",
+    "kanji": "高い",
+    "accent": "2",
+    "mean": "好貴 / 好高"
+  },
+  {
+    "id": 141,
+    "kana": "おつかれさまです",
+    "roma": "o tsu ka re sa ma de su",
+    "kanji": "お疲れ様です",
+    "accent": "6",
+    "mean": "辛苦了"
+  },
+  {
+    "id": 142,
+    "kana": "しつれいします",
+    "roma": "shi tsu re i shi ma su",
+    "kanji": "失礼します",
+    "accent": "2",
+    "mean": "打擾了"
+  },
+  {
+    "id": 143,
+    "kana": "えっと",
+    "roma": "e tto",
+    "accent": "0",
+    "mean": "這個嘛 / 嗯..."
+  },
+  {
+    "id": 144,
+    "kana": "おもしろい",
+    "roma": "o mo shi ro i",
+    "kanji": "面白い",
+    "accent": "4",
+    "mean": "有趣"
+  },
+  {
+    "id": 145,
+    "kana": "はい",
+    "roma": "ha i",
+    "accent": "1",
+    "mean": "是的 / 好"
+  },
+  {
+    "id": 146,
+    "kana": "やすい",
+    "roma": "ya su i",
+    "kanji": "安い",
+    "accent": "2",
+    "mean": "便宜"
+  },
+  {
+    "id": 147,
+    "kana": "がんばります",
+    "roma": "ga n ba ri ma su",
+    "kanji": "頑張ります",
+    "accent": "4",
+    "mean": "我會努力的"
+  },
+  {
+    "id": 148,
+    "kana": "おめでとう",
+    "roma": "o me de tō",
+    "accent": "0",
+    "mean": "恭喜"
+  },
+  {
+    "id": 149,
+    "kana": "だから",
+    "roma": "da ka ra",
+    "accent": "1",
+    "mean": "所以說"
+  },
+  {
+    "id": 150,
+    "kana": "つまらない",
+    "roma": "tsu ma ra na i",
+    "accent": "4",
+    "mean": "無聊"
+  },
+  {
+    "id": 151,
+    "kana": "いまいい",
+    "roma": "i ma i i",
+    "kanji": "今いい",
+    "accent": "1",
+    "mean": "現在有空嗎"
+  },
+  {
+    "id": 152,
+    "kana": "これください",
+    "roma": "ko re ku da sa i",
+    "accent": "0",
+    "mean": "請給我這個"
+  },
+  {
+    "id": 153,
+    "kana": "わかりません",
+    "roma": "wa ka ri ma se n",
+    "accent": "5",
+    "mean": "不知道 / 不了解"
+  },
+  {
+    "id": 154,
+    "kana": "おだいじに",
+    "roma": "o da i ji ni",
+    "kanji": "お大事に",
+    "accent": "0",
+    "mean": "請多保重"
+  },
+  {
+    "id": 155,
+    "kana": "それで",
+    "roma": "so re de",
+    "accent": "0",
+    "mean": "然後呢 / 所以呢"
+  },
+  {
+    "id": 156,
+    "kana": "みたい",
+    "roma": "mi ta i",
+    "kanji": "見たい",
+    "accent": "2",
+    "mean": "想看"
+  },
+  {
+    "id": 157,
+    "kana": "いそがしい",
+    "roma": "i so ga shi i",
+    "kanji": "忙しい",
+    "accent": "4",
+    "mean": "忙碌"
+  },
+  {
+    "id": 158,
+    "kana": "みてるだけ",
+    "roma": "mi te ru da ke",
+    "kanji": "見てるだけ",
+    "accent": "1",
+    "mean": "只是看看"
+  },
+  {
+    "id": 159,
+    "kana": "できません",
+    "roma": "de ki ma se n",
+    "accent": "4",
+    "mean": "做不到 / 不可以"
+  },
+  {
+    "id": 160,
+    "kana": "きをつけて",
+    "roma": "ki o tsu ke te",
+    "kanji": "気をつけて",
+    "accent": "1",
+    "mean": "小心 / 小心點"
+  },
+  {
+    "id": 161,
+    "kana": "とにかく",
+    "roma": "to ni ka ku",
+    "accent": "1",
+    "mean": "總之"
+  },
+  {
+    "id": 162,
+    "kana": "やりたい",
+    "roma": "ya ri ta i",
+    "accent": "2",
+    "mean": "想做"
+  },
+  {
+    "id": 163,
+    "kana": "でんわをきるね",
+    "roma": "de n wa o ki ru ne",
+    "kanji": "電話を切るね",
+    "accent": "0",
+    "mean": "我要掛電話了"
+  },
+  {
+    "id": 164,
+    "kana": "かんがえます",
+    "roma": "ka n ga e ma su",
+    "kanji": "考えます",
+    "accent": "4",
+    "mean": "我考慮看看"
+  },
+  {
+    "id": 165,
+    "kana": "やります",
+    "roma": "ya ri ma su",
+    "accent": "3",
+    "mean": "我做 / 我來"
+  },
+  {
+    "id": 166,
+    "kana": "いいいちにちを",
+    "roma": "i i i chi ni chi o",
+    "kanji": "良い1日を",
+    "accent": "1",
+    "mean": "祝你有美好的一天"
+  },
+  {
+    "id": 167,
+    "kana": "きょうみない",
+    "roma": "kyō mi na i",
+    "kanji": "興味ない",
+    "accent": "1",
+    "mean": "沒興趣"
+  },
+  {
+    "id": 168,
+    "kana": "れんらくして",
+    "roma": "re n ra ku shi te",
+    "kanji": "連絡して",
+    "accent": "0",
+    "mean": "保持聯絡 / 聯繫我"
+  },
+  {
+    "id": 169,
+    "kana": "かいます",
+    "roma": "ka i ma su",
+    "kanji": "買います",
+    "accent": "3",
+    "mean": "買"
+  },
+  {
+    "id": 170,
+    "kana": "ざんぎょう",
+    "roma": "za n gyō",
+    "kanji": "残業",
+    "accent": "0",
+    "mean": "加班"
+  },
+  {
+    "id": 171,
+    "kana": "またあいましょう",
+    "roma": "ma ta a i ma shō",
+    "kanji": "また会いましょう",
+    "accent": "3",
+    "mean": "下次再見"
+  },
+  {
+    "id": 172,
+    "kana": "ようするに",
+    "roma": "yō su ru ni",
+    "kanji": "要するに",
+    "accent": "1",
+    "mean": "簡而言之 / 總結來說"
+  },
+  {
+    "id": 173,
+    "kana": "メールして",
+    "roma": "mē ru shi te",
+    "accent": "0",
+    "mean": "發郵件給我"
+  },
+  {
+    "id": 174,
+    "kana": "いりません",
+    "roma": "i ri ma se n",
+    "accent": "4",
+    "mean": "不需要"
+  },
+  {
+    "id": 175,
+    "kana": "ひま",
+    "roma": "hi ma",
+    "kanji": "暇",
+    "accent": "0",
+    "mean": "有空 / 閒暇"
+  },
+  {
+    "id": 176,
+    "kana": "つまり",
+    "roma": "tsu ma ri",
+    "accent": "1",
+    "mean": "也就是說"
+  },
+  {
+    "id": 177,
+    "kana": "ありますか",
+    "roma": "a ri ma su ka",
+    "accent": "4",
+    "mean": "有嗎"
+  },
+  {
+    "id": 178,
+    "kana": "あとでかけなおす",
+    "roma": "a to de ka ke na o su",
+    "kanji": "後でかけ直す",
+    "accent": "0",
+    "mean": "待會再回撥"
+  },
+  {
+    "id": 179,
+    "kana": "しちゃくしたい",
+    "roma": "shi cha ku shi ta i",
+    "kanji": "試着したい",
+    "accent": "0",
+    "mean": "我想試穿"
+  },
+  {
+    "id": 180,
+    "kana": "どうかん",
+    "roma": "dō ka n",
+    "kanji": "同感",
+    "accent": "0",
+    "mean": "同感 / 我也這麼覺得"
+  },
+  {
+    "id": 181,
+    "kana": "わたしも",
+    "roma": "wa ta shi mo",
+    "kanji": "私も",
+    "accent": "0",
+    "mean": "我也是"
+  },
+  {
+    "id": 182,
+    "kana": "おさきにどうぞ",
+    "roma": "o sa ki ni dō zo",
+    "kanji": "お先にどうぞ",
+    "accent": "0",
+    "mean": "您先請"
+  },
+  {
+    "id": 183,
+    "kana": "ありえない",
+    "roma": "a ri e na i",
+    "accent": "3",
+    "mean": "不可能 / 太扯了"
+  },
+  {
+    "id": 184,
+    "kana": "やられた",
+    "roma": "ya ra re ta",
+    "accent": "0",
+    "mean": "完蛋了 / 被騙了"
+  },
+  {
+    "id": 185,
+    "kana": "きのどくに",
+    "roma": "ki no do ku ni",
+    "kanji": "気の毒に",
+    "accent": "3",
+    "mean": "真可憐 / 太不幸了"
+  },
+  {
+    "id": 186,
+    "kana": "こころづよい",
+    "roma": "ko ko ro dzu yo i",
+    "kanji": "心強い",
+    "accent": "4",
+    "mean": "令人安心 / 踏實"
+  },
+  {
+    "id": 187,
+    "kana": "もんだいない",
+    "roma": "mo n da i na i",
+    "kanji": "問題ない",
+    "accent": "1",
+    "mean": "沒問題"
+  },
+  {
+    "id": 188,
+    "kana": "いける",
+    "roma": "i ke ru",
+    "kanji": "行ける",
+    "accent": "0",
+    "mean": "可以的 / 行"
+  },
+  {
+    "id": 189,
+    "kana": "ごめんください",
+    "roma": "go me n ku da sa i",
+    "accent": "3",
+    "mean": "有人在嗎"
+  },
+  {
+    "id": 190,
+    "kana": "てつだって",
+    "roma": "te tsu da tte",
+    "kanji": "手伝って",
+    "accent": "3",
+    "mean": "幫幫我"
+  },
+  {
+    "id": 191,
+    "kana": "ねむたい",
+    "roma": "ne mu ta i",
+    "kanji": "眠たい",
+    "accent": "3",
+    "mean": "想睡覺"
+  },
+  {
+    "id": 192,
+    "kana": "むりだよ",
+    "roma": "mu ri da yo",
+    "kanji": "無理だよ",
+    "accent": "1",
+    "mean": "不可能的啦"
+  },
+  {
+    "id": 193,
+    "kana": "よろしくね",
+    "roma": "yo ro shi ku ne",
+    "accent": "0",
+    "mean": "請多指教囉"
+  },
+  {
+    "id": 194,
+    "kana": "どうも",
+    "roma": "dō mo",
+    "accent": "1",
+    "mean": "你好 / 謝謝"
+  },
+  {
+    "id": 195,
+    "kana": "そろそろ",
+    "roma": "so ro so ro",
+    "accent": "1",
+    "mean": "差不多該..."
+  },
+  {
+    "id": 196,
+    "kana": "しらなかった",
+    "roma": "shi ra na ka tta",
+    "kanji": "知らなかった",
+    "accent": "3",
+    "mean": "我以前不知道"
+  },
+  {
+    "id": 197,
+    "kana": "よかった",
+    "roma": "yo ka tta",
+    "accent": "1",
+    "mean": "太好了"
+  },
+  {
+    "id": 198,
+    "kana": "そうだね",
+    "roma": "sō da ne",
+    "accent": "1",
+    "mean": "也是呢"
+  },
+  {
+    "id": 199,
+    "kana": "ほんとう",
+    "roma": "ho n tō",
+    "kanji": "本当",
+    "accent": "0",
+    "mean": "真的"
+  },
+  {
+    "id": 200,
+    "kana": "またね",
+    "roma": "ma ta ne",
+    "accent": "0",
+    "mean": "再見"
+  }
+]
