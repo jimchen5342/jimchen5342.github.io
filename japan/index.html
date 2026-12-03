@@ -65,6 +65,7 @@
 			padding: 5px;
 			display: flex;
 			flex-direction: row;
+      /* max-height: 118px; */
 		}
     .active {
       border-color: #2d8cf0;
@@ -285,12 +286,19 @@
         });
 
         renderCard.render();
+        const div = document.querySelector('#cardbox');
+        div.style.flex = "1 1 auto";
         setTimeout(() => {
           let arr = document.querySelectorAll(".card");
           arr.forEach((el, index) => {
             el.addEventListener("click", () => { changeActive(el) }, false);
             el.style.cursor = "pointer";
-          })
+          });
+
+          const hasVerticalScrollbar = div.scrollHeight > div.clientHeight;
+          if(hasVerticalScrollbar == false) {
+            div.style.flex = "0 0 auto";
+          }
         }, 300);
         if(typeof selectedCard.value == "string") {
           let el = document.querySelector("#" + selectedCard.value);
